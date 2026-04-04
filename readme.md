@@ -1,9 +1,3 @@
-# MERN Blog Demo Teaching Notes
-
-This README is written as a classroom-friendly guide so you can teach the complete flow step by step without losing track.
-
----
-
 ## Project Goal
 
 Build a very basic MERN blog application with:
